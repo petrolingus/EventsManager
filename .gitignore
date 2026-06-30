@@ -1,0 +1,41 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.tlog
+*.idb
+*.ipdb
+*.iobj
+*.lastbuildstate
+*.log
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains IDEs
+.idea/
+
+# NuGet caches (the build uses the vendored lib/ folder via HintPath, not these)
+packages/
+packages_temp/
+*.nupkg
+nuget.exe
+
+# JetBrains Rider per-user solution settings
+*.DotSettings.user
+
+# OS
+Thumbs.db
+.DS_Store
